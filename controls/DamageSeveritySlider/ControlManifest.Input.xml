@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Aero" constructor="DamageSeveritySlider" version="0.0.1" display-name-key="Damage Severity Slider" description-key="Interaktywny wskaźnik stopnia uszkodzeń" control-type="virtual">
+    
+    <!-- Zewnętrzne usługi - wyłączone -->
+    <external-service-usage enabled="false" />
+
+    <!-- Kluczowa właściwość - to z nią łączy się Power Apps (odwołujesz się do niej w index.ts) -->
+    <property name="damageValue" display-name-key="Stopień uszkodzenia" description-key="Wartość od 0 do 100" of-type="Whole.None" usage="bound" required="true" />
+
+    <resources>
+      <code path="index.ts" order="1"/>
+      <!-- Platformowe biblioteki React, których wymaga framework PCF -->
+      <platform-library name="React" version="16.8.6" />
+      <platform-library name="Fluent" version="8.29.0" />
+    </resources>
+    
+  </control>
+</manifest>
